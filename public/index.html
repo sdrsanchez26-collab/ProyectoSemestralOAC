@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tic Tac Toe 3D en línea</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Tic Tac Toe <span class="g3d">3D</span><small>4×4×4 · en línea</small></h1>
+
+<section class="panel" id="panel">
+  <div class="marcador" aria-label="Marcador">
+    <div class="chip x" id="chipx"><b>X</b><span>Jugador 1<i class="tu"> · tú</i></span><em id="nx" title="Fichas colocadas">0</em></div>
+    <div class="vs">VS</div>
+    <div class="chip o" id="chipo"><b>O</b><span>Jugador 2<i class="tu"> · tú</i></span><em id="no" title="Fichas colocadas">0</em></div>
+  </div>
+  <div class="fila">
+    <div id="rol">Conectando…</div>
+    <div id="turno"></div>
+    <div id="msg" role="status" aria-live="polite"></div>
+  </div>
+  <div class="fila">
+    <div id="conn"></div>
+    <div id="coord">X= Y= Z=</div>
+    <button class="ctl" id="reiniciar" disabled>Reiniciar partida</button>
+  </div>
+</section>
+
+<section class="barra" aria-label="Opciones">
+  <button class="ctl" id="sonido" aria-pressed="false">Sonido: no</button>
+</section>
+
+<div class="escena vista-capas" id="escena">
+  <div class="cubo" id="capas"></div>
+</div>
+
+<p class="ayuda" id="ayuda"></p>
+
+<canvas id="confeti" aria-hidden="true"></canvas>
+<script src="app.js"></script>
+</body>
+</html>

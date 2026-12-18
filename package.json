@@ -1,0 +1,17 @@
+{
+  "name": "tictactoe3d-online",
+  "version": "1.0.0",
+  "description": "TicTacToe 3D 4x4x4 multijugador (LAN y WAN) con Node.js y WebSocket",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
